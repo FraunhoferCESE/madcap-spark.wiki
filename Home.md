@@ -16,8 +16,8 @@
  * First installation setup: 
    http://spark.apache.org/docs/latest/programming-guide.html#linking-with-spark
  * To use Spark SQL
-  + Add spark-sql dependency
-    > http://stackoverflow.com/questions/36302922/spark-sql-package-not-found
+    + Add spark-sql dependency
+      > http://stackoverflow.com/questions/36302922/spark-sql-package-not-found
    
-  + Follow: http://spark.apache.org/docs/latest/sql-programming-guide.html#json-datasets
+    + Follow: http://spark.apache.org/docs/latest/sql-programming-guide.html#json-datasets
    
