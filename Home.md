@@ -10,3 +10,14 @@
     * Web archive: http://web.archive.org/web/20161213175716/https://blog.insightdatascience.com/spinning-up-a-free-hadoop-cluster-step-by-step-c406d56bae42?gi=71fc0bb66e4f
 * http://blog.insightdatalabs.com/spark-cluster-step-by-step/
     * Web archive: http://web.archive.org/web/20161207165703/http://blog.insightdatalabs.com/spark-cluster-step-by-step/
+
+# Using Spark with Java
+ * Uses Maven for build
+ * First installation setup: 
+   http://spark.apache.org/docs/latest/programming-guide.html#linking-with-spark
+ * To use Spark SQL:
+  * Add spark-sql dependency
+    >> http://stackoverflow.com/questions/36302922/spark-sql-package-not-found
+   
+  * Follow: http://spark.apache.org/docs/latest/sql-programming-guide.html#json-datasets
+   
