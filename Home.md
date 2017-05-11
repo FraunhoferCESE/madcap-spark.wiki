@@ -23,13 +23,14 @@
     + Follow: http://spark.apache.org/docs/latest/sql-programming-guide.html#json-datasets
 
 # Starting Hadoop/YARN/Spark
-* log in to Spark1 as `hadoop`
-```
-cd /usr/local/hadoop/sbin
-./start-dfs.sh
-./start-yarn.sh
+log in to `Spark1`
 
-cd /usr/local/spark/sbin
-./start-all.sh
-```
+`su - hadoop`
+`cd /usr/local/hadoop/sbin`
+`./start-dfs.sh`
+`./start-yarn.sh`
+
+`cd /usr/local/spark/sbin`
+`./start-all.sh`
+
    
