@@ -10,6 +10,7 @@
     * Web archive: http://web.archive.org/web/20161213175716/https://blog.insightdatascience.com/spinning-up-a-free-hadoop-cluster-step-by-step-c406d56bae42?gi=71fc0bb66e4f
 * http://blog.insightdatalabs.com/spark-cluster-step-by-step/
     * Web archive: http://web.archive.org/web/20161207165703/http://blog.insightdatalabs.com/spark-cluster-step-by-step/
+* Better way of settingup up passwordless: https://medium.com/@luck/setup-passwordless-ssh-on-ubuntu-16-04-7ac81592fee6
 
 # Using Spark with Java
  * Uses Maven for build
