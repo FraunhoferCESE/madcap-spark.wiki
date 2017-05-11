@@ -13,6 +13,7 @@
 * Better way of settingup up passwordless: https://medium.com/@luck/setup-passwordless-ssh-on-ubuntu-16-04-7ac81592fee6
 
 # Using Spark with Java
+ * Spark GIT repository for examples - github.com/apache/spark
  * Uses Maven for build
  * First installation setup: 
    http://spark.apache.org/docs/latest/programming-guide.html#linking-with-spark
