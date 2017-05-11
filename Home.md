@@ -21,4 +21,15 @@
       > http://stackoverflow.com/questions/36302922/spark-sql-package-not-found
    
     + Follow: http://spark.apache.org/docs/latest/sql-programming-guide.html#json-datasets
+
+# Starting Hadoop/YARN/Spark
+* log in to Spark1 as `hadoop`
+```
+cd /usr/local/hadoop/sbin
+./start-dfs.sh
+./start-yarn.sh
+
+cd /usr/local/spark/sbin
+./start-all.sh
+```
    
