@@ -24,13 +24,14 @@
 
 # Starting Hadoop/YARN/Spark
 log in to `Spark1`
+```
+su - hadoop
 
-`su - hadoop`
-`cd /usr/local/hadoop/sbin`
-`./start-dfs.sh`
-`./start-yarn.sh`
+cd /usr/local/hadoop/sbin
+./start-dfs.sh
+./start-yarn.sh
 
-`cd /usr/local/spark/sbin`
-`./start-all.sh`
-
+cd /usr/local/spark/sbin
+./start-all.sh
+```
    
