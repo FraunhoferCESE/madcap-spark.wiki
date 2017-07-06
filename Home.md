@@ -24,7 +24,10 @@
     + Follow: http://spark.apache.org/docs/latest/sql-programming-guide.html#json-datasets
 
 # Starting Hadoop/YARN/Spark
-log in to `Spark1`
+logging in to `spark`
+1. Install [PuTTY](http://www.putty.org/). 
+2. Using the basic configuration, login to host `spark1`. 
+3. Enter username and password.
 ```
 su - hadoop
 
